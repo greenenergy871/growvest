@@ -1,0 +1,940 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Read the Growvest Terms of Service governing access to and use of the Growvest website.">
+
+  <title>Terms of Service | Growvest</title>
+
+  <style>
+    :root {
+      --navy: #071b2e;
+      --navy-light: #102c43;
+      --gold: #c9a45c;
+      --gold-light: #e2c783;
+      --white: #ffffff;
+      --text: #263849;
+      --muted: #788695;
+      --background: #f4f6f8;
+      --border: #e3e8ed;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: #987538;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .navbar {
+      min-height: 78px;
+      padding: 0 7%;
+      background: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: white;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo img {
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #d7e0e8;
+      font-size: 13px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-light);
+    }
+
+    .nav-button {
+      padding: 10px 18px;
+      background: var(--gold);
+      color: var(--navy) !important;
+      border-radius: 5px;
+      font-weight: 800;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(7, 27, 46, 0.91), rgba(7, 27, 46, 0.95)),
+        url("assets/Golden Hour Skyline Reflection(1).png");
+      background-size: cover;
+      background-position: center;
+      padding: 75px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-label {
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 5vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #c4d0da;
+      font-size: 14px;
+    }
+
+    .page-container {
+      max-width: 1100px;
+      margin: 55px auto 80px;
+      padding: 0 22px;
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .sidebar {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 24px 20px;
+      position: sticky;
+      top: 25px;
+    }
+
+    .sidebar h3 {
+      color: var(--navy);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #657585;
+      font-size: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid #f0f2f4;
+    }
+
+    .sidebar a:hover {
+      color: #987538;
+    }
+
+    .policy {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 42px;
+      min-width: 0;
+    }
+
+    .policy-meta {
+      background: #f8f9fa;
+      border-left: 3px solid var(--gold);
+      padding: 15px 18px;
+      margin-bottom: 32px;
+      color: #71808e;
+      font-size: 12px;
+    }
+
+    .policy h2 {
+      color: var(--navy);
+      font-size: 21px;
+      margin: 35px 0 12px;
+      line-height: 1.4;
+      scroll-margin-top: 25px;
+    }
+
+    .policy h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .policy h3 {
+      color: var(--navy-light);
+      font-size: 15px;
+      margin: 20px 0 8px;
+    }
+
+    .policy p {
+      color: #647382;
+      font-size: 13px;
+      margin-bottom: 13px;
+    }
+
+    .policy ul {
+      padding-left: 23px;
+      margin: 10px 0 17px;
+    }
+
+    .policy li {
+      color: #647382;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .notice {
+      padding: 17px 20px;
+      border: 1px solid #eadbb8;
+      background: #fcf8ee;
+      border-radius: 7px;
+      margin: 25px 0;
+    }
+
+    .notice strong {
+      color: #80632d;
+      font-size: 13px;
+    }
+
+    .notice p {
+      margin: 5px 0 0;
+      color: #766b56;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    footer {
+      background: #041321;
+      color: #9eacb8;
+      padding: 35px 7%;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-brand {
+      color: white;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: #aab6c0;
+      font-size: 12px;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 25px;
+      padding-top: 20px;
+      font-size: 11px;
+    }
+
+    @media (max-width: 850px) {
+      .page-container {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 20px;
+      }
+
+      .policy {
+        padding: 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .logo {
+        font-size: 21px;
+      }
+
+      .logo img {
+        width: 36px;
+        height: 36px;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 60px 20px;
+      }
+
+      .page-container {
+        margin-top: 30px;
+        padding: 0 12px;
+      }
+
+      .policy {
+        padding: 24px 20px;
+      }
+
+      .sidebar nav {
+        grid-template-columns: 1fr;
+      }
+
+      .policy h2 {
+        font-size: 19px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+      <img src="assets/Golden Growth G Logo.png" alt="Growvest logo">
+      GROWVEST
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="nav-button">Sign In</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-label">Website terms</div>
+    <h1>Terms of Service</h1>
+    <p>Please read these terms carefully before using Growvest.</p>
+  </section>
+
+  <main class="page-container">
+
+    <!-- TABLE OF CONTENTS -->
+    <aside class="sidebar">
+      <h3>On this page</h3>
+
+      <nav>
+        <a href="#agreement">1. Agreement</a>
+        <a href="#eligibility">2. Eligibility</a>
+        <a href="#website">3. Website Purpose</a>
+        <a href="#accounts">4. User Accounts</a>
+        <a href="#investments">5. Investment Services</a>
+        <a href="#fund">6. Proposed Fund Structure</a>
+        <a href="#risk">7. Investment Risks</a>
+        <a href="#payments">8. Payments and Deposits</a>
+        <a href="#crypto">9. Digital Assets</a>
+        <a href="#conduct">10. User Responsibilities</a>
+        <a href="#ip">11. Intellectual Property</a>
+        <a href="#third-party">12. Third-Party Services</a>
+        <a href="#availability">13. Website Availability</a>
+        <a href="#liability">14. Limitation of Liability</a>
+        <a href="#indemnity">15. Indemnification</a>
+        <a href="#termination">16. Termination</a>
+        <a href="#law">17. Governing Law</a>
+        <a href="#changes">18. Changes to Terms</a>
+        <a href="#contact">19. Contact</a>
+      </nav>
+    </aside>
+
+    <!-- TERMS CONTENT -->
+    <article class="policy">
+
+      <div class="policy-meta">
+        <strong>Effective date:</strong> December 18, 2026<br>
+        <strong>Last updated:</strong> December 18, 2026<br>
+        <strong>Website:</strong> Growvest
+      </div>
+
+      <div class="notice">
+        <strong>Important: Growvest is under development.</strong>
+        <p>
+          Growvest is not currently accepting investments, subscriptions,
+          deposits, or cryptocurrency transfers. This website is intended
+          to provide general information about the developing platform.
+          No investment offering is being made through this website.
+        </p>
+      </div>
+
+      <h2 id="agreement">1. Agreement to These Terms</h2>
+
+      <p>
+        These Terms of Service ("Terms") govern your access to and use
+        of the Growvest website and related online features ("Website").
+        "Growvest," "we," "our," and "us" refer to the Growvest website
+        operator, whose legal entity and contact details must be identified
+        before the platform launches.
+      </p>
+
+      <p>
+        By accessing or using the Website, you agree to these Terms
+        and our <a href="privacy.html">Privacy Policy</a>.
+        If you do not agree, do not use the Website.
+      </p>
+
+      <p>
+        These Terms govern website use only. Any future investment
+        relationship will require separate legal agreements and
+        applicable offering documents.
+      </p>
+
+      <h2 id="eligibility">2. Eligibility</h2>
+
+      <p>
+        You must be legally capable of entering into a binding agreement
+        to use the Website.
+      </p>
+
+      <p>
+        Investment opportunities, if introduced, may have additional
+        age, residency, identity verification, investor qualification,
+        and other eligibility requirements.
+      </p>
+
+      <p>
+        Creating an account does not establish that you qualify to
+        invest or that any investment opportunity is available to you.
+      </p>
+
+      <h2 id="website">3. Purpose of the Website</h2>
+
+      <p>
+        Growvest is being developed as an investment platform intended
+        to explore opportunities involving real estate and business
+        projects through a proposed pooled investment model.
+      </p>
+
+      <p>
+        The Website may contain general descriptions of the platform,
+        its proposed approach, and potential future services.
+        These descriptions are informational and may change.
+      </p>
+
+      <p>
+        Nothing on the Website should be interpreted as:
+      </p>
+
+      <ul>
+        <li>An offer to sell securities or other investment products.</li>
+        <li>A solicitation to purchase any security or investment.</li>
+        <li>Personalized investment, tax, or legal advice.</li>
+        <li>A promise that any investment will become available.</li>
+        <li>A guarantee of profits, income, or investment returns.</li>
+      </ul>
+
+      <h2 id="accounts">4. User Accounts</h2>
+
+      <p>
+        Certain features may require an account. If account registration
+        becomes available, you agree to provide accurate and current
+        information and to update it when necessary.
+      </p>
+
+      <p>You are responsible for:</p>
+
+      <ul>
+        <li>Maintaining the confidentiality of your login credentials.</li>
+        <li>Taking reasonable steps to protect your account.</li>
+        <li>Notifying us of suspected unauthorized account access.</li>
+        <li>Providing accurate information when using the Website.</li>
+        <li>Using your account only for lawful purposes.</li>
+      </ul>
+
+      <p>
+        You must not share your password or attempt to access another
+        person's account without authorization.
+      </p>
+
+      <p>
+        We may suspend or restrict accounts where reasonably necessary
+        to protect users, investigate suspected abuse, comply with law,
+        or maintain platform security.
+      </p>
+
+      <h2 id="investments">5. Investment Services and Availability</h2>
+
+      <p>
+        Growvest is under development. No investment subscriptions,
+        deposits, or investment transactions are currently being
+        accepted through the Website.
+      </p>
+
+      <p>
+        Future investment services, if launched, will be offered only
+        through an appropriate legal and regulatory structure and
+        subject to applicable eligibility requirements and offering
+        documentation.
+      </p>
+
+      <p>
+        The proposed minimum investment amount of $300 is not a
+        currently available investment offer or a promise that any
+        offering will have that minimum. Any minimum will be established
+        in the final applicable offering documents.
+      </p>
+
+      <p>
+        We may change, postpone, restrict, or discontinue planned
+        features or services, subject to applicable law and any
+        binding agreements.
+      </p>
+
+      <h2 id="fund">6. Proposed Pooled Investment Structure</h2>
+
+      <p>
+        Growvest is exploring a model in which investor capital may
+        be pooled into an investment vehicle that allocates capital
+        across multiple real estate and business projects.
+      </p>
+
+      <p>
+        This is a description of a proposed business concept, not
+        confirmation that a fund currently exists or is operating.
+      </p>
+
+      <p>
+        If a pooled investment vehicle is established, its legal
+        structure, manager, investment objectives, fees, expenses,
+        ownership interests, allocation methods, withdrawal rights,
+        distribution policies, and risks will be described in the
+        applicable legal and offering documents.
+      </p>
+
+      <p>
+        Unless the final offering documents expressly provide otherwise,
+        an investment in a pooled vehicle should not be understood
+        as direct ownership of each property or business held by it.
+      </p>
+
+      <h2 id="risk">7. Investment Risks</h2>
+
+      <p>
+        All investments involve risk. The value of an investment may
+        increase or decrease, and investors may lose some or all of
+        their invested capital.
+      </p>
+
+      <p>Potential risks associated with real estate and business investments include:</p>
+
+      <ul>
+        <li>Market conditions and changes in asset values.</li>
+        <li>Property vacancies, operating expenses, and maintenance costs.</li>
+        <li>Construction delays and development cost overruns.</li>
+        <li>Business failure or underperformance.</li>
+        <li>Borrowing costs, interest rates, and financing risks.</li>
+        <li>Regulatory, tax, and legal changes.</li>
+        <li>Liquidity limitations and restrictions on withdrawals.</li>
+        <li>Concentration, valuation, and management risks.</li>
+        <li>Delays, reductions, or suspension of distributions.</li>
+      </ul>
+
+      <p>
+        Past performance, if presented in future materials, will not
+        guarantee future results. Projected or targeted returns are
+        estimates and are not guaranteed.
+      </p>
+
+      <p>
+        You should carefully review all applicable risk disclosures
+        and offering documents before making an investment decision.
+      </p>
+
+      <h2 id="payments">8. Payments, Deposits, and Withdrawals</h2>
+
+      <p>
+        Growvest is not currently accepting deposits, investment
+        subscriptions, or other investment payments.
+      </p>
+
+      <p>
+        If payment functionality becomes available, payment methods,
+        processing arrangements, fees, settlement procedures, and
+        withdrawal conditions will be described in the relevant
+        service terms and offering documents.
+      </p>
+
+      <p>
+        Do not transfer money to any individual, bank account,
+        cryptocurrency address, or payment account claiming to
+        represent Growvest unless an official, verified process
+        has been introduced through the platform.
+      </p>
+
+      <h2 id="crypto">9. Digital Assets and Wallet Connections</h2>
+
+      <p>
+        Growvest does not currently accept Bitcoin, Ethereum, or
+        other cryptocurrency deposits.
+      </p>
+
+      <p>
+        Any future wallet connection feature may be used for
+        authentication or other expressly described functions.
+        Connecting a wallet does not itself constitute an investment,
+        payment, subscription, identity verification, or proof of
+        investor eligibility.
+      </p>
+
+      <p>
+        Growvest will never require your wallet seed phrase or
+        private keys. You should never disclose these credentials.
+      </p>
+
+      <p>
+        Digital asset transactions may be irreversible and may
+        involve network fees, technical risks, and price volatility.
+        Any future digital asset functionality will be subject to
+        separate terms and applicable legal requirements.
+      </p>
+
+      <h2 id="conduct">10. Acceptable Use and User Responsibilities</h2>
+
+      <p>You agree not to:</p>
+
+      <ul>
+        <li>Use the Website for unlawful or fraudulent activities.</li>
+        <li>Provide false, misleading, or deceptive information.</li>
+        <li>Attempt unauthorized access to accounts or systems.</li>
+        <li>Interfere with the Website's operation or security.</li>
+        <li>Upload malicious code, viruses, or harmful software.</li>
+        <li>Scrape, copy, or misuse Website content without authorization.</li>
+        <li>Impersonate another person or misrepresent your identity.</li>
+        <li>Use the Website to violate another person's rights.</li>
+      </ul>
+
+      <p>
+        We may investigate suspected violations and take appropriate
+        action, subject to applicable law.
+      </p>
+
+      <h2 id="ip">11. Intellectual Property</h2>
+
+      <p>
+        Unless otherwise stated, the Website's design, branding,
+        logos, graphics, text, software, and other content are owned
+        by or licensed to Growvest and are protected by applicable
+        intellectual property laws.
+      </p>
+
+      <p>
+        You may access and use Website content for personal,
+        non-commercial informational purposes.
+      </p>
+
+      <p>
+        You may not reproduce, distribute, modify, publicly display,
+        commercially exploit, or create derivative works from
+        protected Website content without prior written permission,
+        except where permitted by law.
+      </p>
+
+      <h2 id="third-party">12. Third-Party Websites and Services</h2>
+
+      <p>
+        The Website may link to third-party websites, tools, payment
+        services, wallet providers, or other external services.
+      </p>
+
+      <p>
+        Third-party services operate under their own terms and
+        privacy policies. Growvest does not control all external
+        services and is not responsible for their independent
+        content, availability, or practices.
+      </p>
+
+      <p>
+        Your use of third-party services may require separate
+        agreements with those providers.
+      </p>
+
+      <h2 id="availability">13. Website Availability and Changes</h2>
+
+      <p>
+        We may update, modify, suspend, or discontinue parts of
+        the Website as development progresses.
+      </p>
+
+      <p>
+        We do not guarantee that the Website will always be available,
+        uninterrupted, error-free, or compatible with every device
+        or browser.
+      </p>
+
+      <p>
+        We may perform maintenance, security updates, and technical
+        changes when necessary.
+      </p>
+
+      <h2 id="liability">14. Disclaimer and Limitation of Liability</h2>
+
+      <h3>A. Website information</h3>
+
+      <p>
+        Website content is provided for general informational
+        purposes. To the extent permitted by law, we make no
+        guarantee that all content is complete, accurate,
+        current, or suitable for every purpose.
+      </p>
+
+      <h3>B. No professional advice</h3>
+
+      <p>
+        Website content does not constitute personalized financial,
+        investment, tax, or legal advice. You should obtain advice
+        appropriate to your circumstances before making important
+        financial or legal decisions.
+      </p>
+
+      <h3>C. Limitation of liability</h3>
+
+      <p>
+        To the maximum extent permitted by applicable law, Growvest
+        and its operators, employees, representatives, and service
+        providers will not be liable for indirect, incidental,
+        special, consequential, exemplary, or punitive damages
+        arising from your use of or inability to use the Website.
+      </p>
+
+      <p>
+        This may include loss of data, business interruption,
+        lost profits, or losses arising from unauthorized access,
+        third-party services, or technical failures.
+      </p>
+
+      <p>
+        Nothing in these Terms excludes or limits liability that
+        cannot legally be excluded or limited, including any
+        rights or remedies that applicable law makes non-waivable.
+      </p>
+
+      <h2 id="indemnity">15. Indemnification</h2>
+
+      <p>
+        To the extent permitted by applicable law, you agree to
+        be responsible for claims, losses, liabilities, and
+        reasonable expenses arising from your unlawful use of
+        the Website, your violation of these Terms, or your
+        infringement of another person's rights.
+      </p>
+
+      <p>
+        This provision does not apply to the extent a claim results
+        from conduct for which you cannot legally be held responsible.
+      </p>
+
+      <h2 id="termination">16. Suspension and Termination</h2>
+
+      <p>
+        We may suspend or terminate access to the Website or certain
+        features where reasonably necessary for security, legal
+        compliance, suspected misuse, or operational reasons.
+      </p>
+
+      <p>
+        You may stop using the Website at any time.
+      </p>
+
+      <p>
+        Any obligations or rights that by their nature should
+        continue after termination will survive to the extent
+        permitted by law.
+      </p>
+
+      <h2 id="law">17. Governing Law and Disputes</h2>
+
+      <p>
+        These Terms will be governed by the laws of the state
+        identified in the final legal terms adopted by the Growvest
+        operating entity, without regard to conflict-of-law rules,
+        except where applicable law requires otherwise.
+      </p>
+
+      <p>
+        The governing state and appropriate dispute resolution
+        procedures must be confirmed by Growvest's legal counsel
+        before launch. Nothing in this section removes any
+        non-waivable rights available under applicable law.
+      </p>
+
+      <h2 id="changes">18. Changes to These Terms</h2>
+
+      <p>
+        We may revise these Terms as the Website develops,
+        services change, or legal requirements evolve.
+      </p>
+
+      <p>
+        When updated, we will revise the "Last updated" date
+        shown at the top of this page. Where required by law,
+        we will provide additional notice or obtain consent.
+      </p>
+
+      <p>
+        Your continued use of the Website after updated Terms
+        become effective constitutes acceptance only to the
+        extent permitted by applicable law.
+      </p>
+
+      <h2>19. Severability and Entire Agreement</h2>
+
+      <p>
+        If any provision of these Terms is found unenforceable,
+        the remaining provisions will continue to apply to the
+        extent permitted by law.
+      </p>
+
+      <p>
+        These Terms and the policies expressly incorporated into
+        them govern your use of the Website. They do not replace
+        any separate written agreement governing a future
+        investment or regulated service.
+      </p>
+
+      <h2 id="contact">20. Contact Information</h2>
+
+      <p>
+        If you have questions about these Terms, please contact
+        Growvest through our official contact page.
+      </p>
+
+      <p>
+        <strong>Website:</strong>
+        <a href="index.html">Growvest</a>
+      </p>
+
+      <p>
+        <strong>Contact page:</strong>
+        <a href="contact.html">Contact Growvest</a>
+      </p>
+
+      <p>
+        The legal operating entity, official business address,
+        and designated legal contact should be inserted here
+        once confirmed.
+      </p>
+
+      <div class="notice">
+        <strong>Final notice</strong>
+        <p>
+          These Terms govern use of the Growvest website only.
+          Any future investment opportunity will be governed
+          by its own legally applicable offering documents,
+          subscription agreements, and related contracts.
+        </p>
+      </div>
+
+      <a href="index.html" class="back-link">← Back to Growvest</a>
+
+    </article>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-content">
+
+      <div class="footer-brand">GROWVEST</div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="investment-plans.html">Our Approach</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="risk-disclosure.html">Risk Disclosure</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Growvest. All rights reserved.
+      <br><br>
+      Growvest is under development and is not currently accepting
+      investments or deposits. Investing involves risk, including
+      possible loss of principal.
+    </div>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+```
