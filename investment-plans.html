@@ -1,0 +1,1190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Growvest investment opportunities, proposed investment periods, and terms.">
+  <meta name="theme-color" content="#081426">
+  <title>Investment Plans | Growvest</title>
+
+  <style>
+    :root {
+      --navy: #081426;
+      --navy-light: #10233d;
+      --gold: #d6ad5c;
+      --gold-light: #f0d28e;
+      --white: #ffffff;
+      --muted: #aeb9c9;
+      --background: #f5f7fa;
+      --text: #172337;
+      --green: #2b8a65;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1160px;
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      background: var(--navy);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: white;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      color: #e5eaf1;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold);
+    }
+
+    .nav-button {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(8,20,38,.97), rgba(8,20,38,.83)),
+        url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 0;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.15;
+      max-width: 850px;
+      margin: auto auto 20px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: #d3dce9;
+      font-size: 17px;
+      max-width: 690px;
+      margin: auto;
+    }
+
+    /* NOTICE */
+
+    .notice {
+      margin: 35px auto 0;
+      max-width: 900px;
+      padding: 17px 20px;
+      border: 1px solid rgba(214,173,92,.5);
+      background: rgba(214,173,92,.1);
+      border-radius: 8px;
+      color: #f1dfb9;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    /* INTRO */
+
+    section {
+      padding: 80px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: #a77b2d;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(29px, 4vw, 42px);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: #687487;
+    }
+
+    /* PLAN CARDS */
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      background: white;
+      border-radius: 12px;
+      padding: 30px 24px;
+      box-shadow: 0 8px 30px rgba(10,25,45,.06);
+      border: 1px solid #e8ebf0;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: .3s;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 35px rgba(10,25,45,.1);
+    }
+
+    .plan-card.featured {
+      border: 2px solid var(--gold);
+    }
+
+    .popular {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 10px;
+      font-weight: bold;
+      padding: 5px 15px;
+      border-radius: 20px;
+      white-space: nowrap;
+      letter-spacing: 1px;
+    }
+
+    .plan-name {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .plan-description {
+      color: #8791a0;
+      font-size: 13px;
+      min-height: 42px;
+    }
+
+    .rate-label {
+      color: #8993a2;
+      font-size: 12px;
+      margin-top: 25px;
+    }
+
+    .rate {
+      color: var(--navy);
+      font-size: 42px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 5px 0;
+    }
+
+    .rate span {
+      color: #a77b2d;
+      font-size: 16px;
+    }
+
+    .rate-note {
+      color: #8791a0;
+      font-size: 11px;
+      min-height: 35px;
+    }
+
+    .plan-divider {
+      height: 1px;
+      background: #e9edf2;
+      margin: 22px 0;
+    }
+
+    .plan-details {
+      list-style: none;
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .plan-details li {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      margin-bottom: 14px;
+      color: #657184;
+    }
+
+    .plan-details strong {
+      color: var(--navy);
+      text-align: right;
+    }
+
+    .plan-button {
+      display: block;
+      text-align: center;
+      background: var(--navy);
+      color: white;
+      padding: 13px 15px;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .plan-button:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .featured .plan-button {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .featured .plan-button:hover {
+      background: var(--gold-light);
+    }
+
+    /* MINIMUM INVESTMENT */
+
+    .minimum-section {
+      background: var(--navy);
+      color: white;
+    }
+
+    .minimum-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .minimum-content .eyebrow {
+      color: var(--gold);
+    }
+
+    .minimum-content h2 {
+      font-size: 38px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .minimum-content p {
+      color: #c1ccda;
+      margin-bottom: 15px;
+    }
+
+    .minimum-amount {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(214,173,92,.4);
+      border-radius: 12px;
+      padding: 35px;
+      text-align: center;
+    }
+
+    .minimum-amount small {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+
+    .minimum-amount h3 {
+      font-size: 65px;
+      color: var(--gold);
+      margin: 10px 0;
+    }
+
+    .minimum-amount p {
+      color: #c1ccda;
+      font-size: 14px;
+    }
+
+    /* HOW IT WORKS */
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .step-card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 25px rgba(0,0,0,.04);
+    }
+
+    .step-number {
+      width: 45px;
+      height: 45px;
+      background: var(--gold);
+      color: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    .step-card h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .step-card p {
+      color: #687487;
+      font-size: 14px;
+    }
+
+    /* FAQ */
+
+    .faq-section {
+      background: #eef1f5;
+    }
+
+    .faq-list {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .faq-item {
+      background: white;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px;
+      background: white;
+      border: none;
+      text-align: left;
+      font-size: 15px;
+      font-weight: bold;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 20px;
+      color: #687487;
+      font-size: 14px;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-icon {
+      color: #a77b2d;
+      font-size: 20px;
+    }
+
+    /* RISK DISCLOSURE */
+
+    .risk-box {
+      background: white;
+      border: 1px solid #e0e5ec;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 25px;
+      margin-top: 35px;
+    }
+
+    .risk-box h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .risk-box p {
+      color: #687487;
+      font-size: 13px;
+    }
+
+    /* CTA */
+
+    .cta {
+      background: linear-gradient(120deg, #10233d, #081426);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: clamp(30px, 4vw, 43px);
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #c5cfdd;
+      max-width: 650px;
+      margin: 0 auto 28px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 14px 28px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .cta-button:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #050d19;
+      color: #aeb9c9;
+      padding: 55px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 35px;
+    }
+
+    .footer-brand p {
+      max-width: 390px;
+      font-size: 14px;
+      margin-top: 15px;
+    }
+
+    footer h4 {
+      color: white;
+      margin-bottom: 15px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: #aeb9c9;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .disclaimer {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 20px;
+      font-size: 12px;
+      color: #8995a6;
+      line-height: 1.7;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 13px;
+      color: #788598;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 1050px) {
+      .plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .minimum-grid,
+      .steps-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .hero {
+        padding: 80px 0;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .plans-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .minimum-content h2 {
+        font-size: 31px;
+      }
+
+      .minimum-amount h3 {
+        font-size: 52px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">Grow<span>vest</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="investment-plans.html" class="active">Investment Plans</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="nav-button">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+
+      <div class="eyebrow">Growvest Investment Opportunities</div>
+
+      <h1>Choose Your Path to <span>Financial Growth</span></h1>
+
+      <p>
+        Explore proposed investment periods designed to provide
+        different participation timelines. Review the terms, understand
+        the risks, and make informed investment decisions.
+      </p>
+
+      <div class="notice">
+        <strong>Important:</strong> The rates displayed on this page
+        are proposed figures, not guaranteed returns or promises of
+        performance. Actual investment terms, availability, and
+        potential distributions must be established in definitive
+        offering documents.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INVESTMENT PLANS -->
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Explore Your Options</div>
+        <h2>Our Proposed Investment Plans</h2>
+        <p>
+          Compare the proposed investment periods and target figures.
+          Each opportunity has its own terms, risks, and eligibility
+          requirements.
+        </p>
+      </div>
+
+      <div class="plans-grid">
+
+        <!-- 1 MONTH -->
+        <div class="plan-card">
+
+          <div class="plan-name">1 Month Plan</div>
+          <p class="plan-description">
+            A short-duration proposed investment option.
+          </p>
+
+          <div class="rate-label">Proposed rate</div>
+          <div class="rate">9.87<span>%</span></div>
+          <p class="rate-note">
+            Return calculation basis must be specified in offering documents.
+          </p>
+
+          <div class="plan-divider"></div>
+
+          <ul class="plan-details">
+            <li>
+              <span>Duration</span>
+              <strong>1 Month</strong>
+            </li>
+            <li>
+              <span>Minimum</span>
+              <strong>$300</strong>
+            </li>
+            <li>
+              <span>Risk</span>
+              <strong>Investment risk applies</strong>
+            </li>
+            <li>
+              <span>Distributions</span>
+              <strong>Subject to terms</strong>
+            </li>
+          </ul>
+
+          <a href="register.html" class="plan-button">
+            Get Started
+          </a>
+
+        </div>
+
+        <!-- 3 MONTHS -->
+        <div class="plan-card">
+
+          <div class="plan-name">3 Month Plan</div>
+          <p class="plan-description">
+            A medium-duration proposed investment option.
+          </p>
+
+          <div class="rate-label">Proposed rate</div>
+          <div class="rate">11.90<span>%</span></div>
+          <p class="rate-note">
+            Return calculation basis must be specified in offering documents.
+          </p>
+
+          <div class="plan-divider"></div>
+
+          <ul class="plan-details">
+            <li>
+              <span>Duration</span>
+              <strong>3 Months</strong>
+            </li>
+            <li>
+              <span>Minimum</span>
+              <strong>$300</strong>
+            </li>
+            <li>
+              <span>Risk</span>
+              <strong>Investment risk applies</strong>
+            </li>
+            <li>
+              <span>Distributions</span>
+              <strong>Subject to terms</strong>
+            </li>
+          </ul>
+
+          <a href="register.html" class="plan-button">
+            Get Started
+          </a>
+
+        </div>
+
+        <!-- 6 MONTHS -->
+        <div class="plan-card featured">
+
+          <div class="popular">FEATURED PLAN</div>
+
+          <div class="plan-name">6 Month Plan</div>
+          <p class="plan-description">
+            A longer-duration proposed investment option.
+          </p>
+
+          <div class="rate-label">Proposed rate</div>
+          <div class="rate">13.56<span>%</span></div>
+          <p class="rate-note">
+            Return calculation basis must be specified in offering documents.
+          </p>
+
+          <div class="plan-divider"></div>
+
+          <ul class="plan-details">
+            <li>
+              <span>Duration</span>
+              <strong>6 Months</strong>
+            </li>
+            <li>
+              <span>Minimum</span>
+              <strong>$300</strong>
+            </li>
+            <li>
+              <span>Risk</span>
+              <strong>Investment risk applies</strong>
+            </li>
+            <li>
+              <span>Distributions</span>
+              <strong>Subject to terms</strong>
+            </li>
+          </ul>
+
+          <a href="register.html" class="plan-button">
+            Get Started
+          </a>
+
+        </div>
+
+        <!-- 1 YEAR -->
+        <div class="plan-card">
+
+          <div class="plan-name">1 Year Plan</div>
+          <p class="plan-description">
+            A longer-term proposed investment option.
+          </p>
+
+          <div class="rate-label">Proposed rate</div>
+          <div class="rate">15.87<span>%</span></div>
+          <p class="rate-note">
+            Return calculation basis must be specified in offering documents.
+          </p>
+
+          <div class="plan-divider"></div>
+
+          <ul class="plan-details">
+            <li>
+              <span>Duration</span>
+              <strong>12 Months</strong>
+            </li>
+            <li>
+              <span>Minimum</span>
+              <strong>$300</strong>
+            </li>
+            <li>
+              <span>Risk</span>
+              <strong>Investment risk applies</strong>
+            </li>
+            <li>
+              <span>Distributions</span>
+              <strong>Subject to terms</strong>
+            </li>
+          </ul>
+
+          <a href="register.html" class="plan-button">
+            Get Started
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MINIMUM INVESTMENT -->
+  <section class="minimum-section">
+    <div class="container minimum-grid">
+
+      <div class="minimum-content">
+        <div class="eyebrow">Getting Started</div>
+
+        <h2>Start Exploring Investment Opportunities</h2>
+
+        <p>
+          Growvest's proposed minimum investment amount is $300.
+          Actual minimums may vary by offering and are subject to
+          eligibility requirements and definitive investment documents.
+        </p>
+
+        <p>
+          Before participating, investors should review the applicable
+          investment terms, fees, risks, liquidity restrictions, and
+          distribution provisions.
+        </p>
+      </div>
+
+      <div class="minimum-amount">
+        <small>Proposed Minimum Investment</small>
+        <h3>$300</h3>
+        <p>
+          Actual investment requirements are determined by each
+          applicable offering.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">The Process</div>
+        <h2>How to Get Started</h2>
+        <p>
+          Understand the steps involved before deciding whether
+          an investment opportunity is right for you.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Create Your Account</h3>
+          <p>
+            Register for an account and provide the information
+            needed for applicable identity verification and
+            investor eligibility checks.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Review the Opportunity</h3>
+          <p>
+            Carefully review the offering documents, investment
+            objectives, terms, fees, risks, and distribution
+            arrangements before making a decision.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Monitor Your Account</h3>
+          <p>
+            If accepted into an offering, use your investor account
+            to review available investment records, updates, and
+            distribution information.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Questions and Answers</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>
+          Important information about Growvest's proposed investment plans.
+        </p>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What is the minimum investment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            The proposed minimum investment is $300. The actual minimum
+            may differ depending on the specific offering and its terms.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Are the displayed rates guaranteed?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            No. The displayed figures are proposed rates and are not
+            guarantees of returns. Actual investment performance can
+            be lower than expected, and investors may lose some or all
+            of their invested capital.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How are investment profits distributed?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Any profit-sharing or distribution arrangement will be
+            described in the definitive documents for the applicable
+            investment offering. Distributions are subject to the
+            offering's terms and actual results.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I withdraw my investment at any time?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Withdrawal rights depend on the specific offering.
+            Investments may be subject to lock-up periods, transfer
+            restrictions, limited liquidity, or other conditions.
+            Review the offering documents before investing.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need to verify my identity?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Identity verification and additional investor eligibility
+            checks may be required before participating in an offering.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I invest in more than one opportunity?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Participation in multiple offerings may be possible where
+            permitted by the applicable offering terms, investor
+            eligibility requirements, and investment limits.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RISK DISCLOSURE -->
+      <div class="risk-box">
+        <h3>Important Risk Disclosure</h3>
+
+        <p>
+          Investing involves risk, including the possible loss of all
+          invested capital. Investment values and distributions can
+          fluctuate. Investments may be illiquid, and investors may
+          not be able to withdraw funds when requested. Proposed rates
+          are not promises or guarantees of future performance.
+          Investors should carefully review all applicable offering
+          documents and consider their financial circumstances,
+          objectives, and risk tolerance before investing.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+
+      <div class="eyebrow">Discover Growvest</div>
+
+      <h2>Take the Next Step with Growvest</h2>
+
+      <p>
+        Learn more about our platform and explore investment
+        opportunities when they become available and you meet
+        the applicable eligibility requirements.
+      </p>
+
+      <a href="register.html" class="cta-button">
+        Create Your Account
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Grow<span>vest</span></a>
+
+          <p>
+            Invest in Possibility. Grow with Purpose.
+            A platform built around investment opportunities,
+            transparency, and responsible participation.
+          </p>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="investment-plans.html">Investment Plans</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Legal</h4>
+
+          <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="risk-disclosure.html">Risk Disclosure</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="disclaimer">
+        <strong>Investment Disclaimer:</strong>
+        All investments involve risk, including possible loss of
+        principal. Past performance does not guarantee future results.
+        The proposed rates shown on this page are not guaranteed returns.
+        Investment availability, eligibility, fees, terms, liquidity,
+        and distributions are governed by the applicable definitive
+        offering documents. Nothing on this website constitutes an
+        offer to sell or solicitation to buy securities, investment
+        advice, or a guarantee of investment performance. Any offer
+        will be made only through applicable legal offering documents
+        and in compliance with relevant laws.
+      </div>
+
+      <div class="copyright">
+        © <span id="year"></span> Growvest. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function() {
+      const isOpen = navLinks.classList.toggle("show");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close mobile menu after clicking a link
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll(".faq-question").forEach(function(button) {
+      button.addEventListener("click", function() {
+        const item = button.parentElement;
+        const isOpen = item.classList.toggle("open");
+        const icon = button.querySelector(".faq-icon");
+
+        icon.textContent = isOpen ? "−" : "+";
+      });
+    });
+
+    // Automatic copyright year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
