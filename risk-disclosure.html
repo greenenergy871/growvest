@@ -1,0 +1,1040 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Read the Growvest investment risk disclosure. Understand the potential risks of pooled real estate and business investments before making an investment decision.">
+  <title>Risk Disclosure | Growvest</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #081426;
+      --navy-light: #10233d;
+      --navy-card: #11243b;
+      --gold: #d6ad62;
+      --gold-light: #efd39a;
+      --white: #ffffff;
+      --text: #e7eaf0;
+      --muted: #aab4c2;
+      --border: rgba(255,255,255,.10);
+      --danger: #f1a5a5;
+      --danger-bg: rgba(180, 55, 55, .12);
+      --max-width: 1160px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      background: var(--navy);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.75;
+    }
+
+    a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--white);
+    }
+
+    .container {
+      width: min(92%, var(--max-width));
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8,20,38,.96);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -.5px;
+    }
+
+    .brand img {
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    nav a {
+      color: #d4dbe5;
+      font-size: 13px;
+      font-weight: 600;
+      transition: color .2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--gold);
+    }
+
+    .nav-button {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 11px 19px;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+
+    .nav-button:hover {
+      background: var(--gold-light);
+      color: var(--navy);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      color: white;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 8px 12px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 90px 0 75px;
+      background:
+        linear-gradient(110deg, rgba(8,20,38,.98), rgba(8,20,38,.83)),
+        url('assets/Golden Hour Skyline Reflection(1).png') center/cover no-repeat;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+    }
+
+    h1 {
+      max-width: 780px;
+      color: var(--white);
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: #c3ccd8;
+      font-size: 16px;
+    }
+
+    .updated {
+      margin-top: 25px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* IMPORTANT NOTICE */
+
+    .notice-wrap {
+      padding-top: 35px;
+    }
+
+    .notice {
+      border: 1px solid rgba(241,165,165,.35);
+      background: var(--danger-bg);
+      border-radius: 9px;
+      padding: 23px 25px;
+    }
+
+    .notice h2 {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--danger);
+      font-size: 15px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .notice p {
+      color: #e5caca;
+      font-size: 13px;
+    }
+
+    /* MAIN LAYOUT */
+
+    .main-layout {
+      display: grid;
+      grid-template-columns: 265px 1fr;
+      gap: 55px;
+      padding-top: 55px;
+      padding-bottom: 90px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 110px;
+      background: var(--navy-light);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 23px 19px;
+    }
+
+    .sidebar h3 {
+      color: var(--gold);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #bdc7d4;
+      font-size: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,.05);
+    }
+
+    .sidebar a:hover {
+      color: var(--gold);
+    }
+
+    .content section {
+      margin-bottom: 48px;
+      scroll-margin-top: 110px;
+    }
+
+    .content h2 {
+      color: var(--white);
+      font-size: 27px;
+      line-height: 1.3;
+      margin-bottom: 17px;
+    }
+
+    .content h3 {
+      color: var(--gold-light);
+      font-size: 18px;
+      margin: 25px 0 9px;
+    }
+
+    .content p {
+      color: #b9c3d0;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .content ul {
+      padding-left: 22px;
+      margin: 12px 0 17px;
+    }
+
+    .content li {
+      color: #b9c3d0;
+      font-size: 14px;
+      margin-bottom: 10px;
+      padding-left: 5px;
+    }
+
+    .content li::marker {
+      color: var(--gold);
+    }
+
+    .gold-line {
+      width: 45px;
+      height: 2px;
+      background: var(--gold);
+      margin-bottom: 22px;
+    }
+
+    .risk-card {
+      background: var(--navy-light);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+      margin: 18px 0;
+    }
+
+    .risk-card h3 {
+      margin-top: 0;
+    }
+
+    .risk-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .final-warning {
+      border: 1px solid rgba(214,173,98,.35);
+      background: rgba(214,173,98,.08);
+      padding: 25px;
+      border-radius: 9px;
+      margin-top: 30px;
+    }
+
+    .final-warning h2 {
+      color: var(--gold-light);
+      font-size: 23px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #050e1b;
+      border-top: 1px solid var(--border);
+      padding: 55px 0 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 45px;
+      padding-bottom: 35px;
+    }
+
+    .footer-brand {
+      color: var(--white);
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 13px;
+    }
+
+    .footer-brand span {
+      color: var(--gold);
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 12px;
+      max-width: 340px;
+    }
+
+    footer h3 {
+      color: var(--gold);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    footer a {
+      display: block;
+      color: #aeb8c6;
+      font-size: 12px;
+      margin-bottom: 9px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      color: #8491a2;
+      font-size: 11px;
+    }
+
+    .disclaimer {
+      margin-top: 20px;
+      max-width: 900px;
+      color: #778598;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: #081426;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 17px;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .main-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar nav {
+        display: block;
+        position: static;
+        width: 100%;
+        padding: 0;
+        border: 0;
+      }
+
+      .sidebar a {
+        display: inline-block;
+        margin-right: 13px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .hero {
+        padding: 65px 0 55px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .notice {
+        padding: 19px;
+      }
+
+      .content h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container navbar">
+
+      <a href="index.html" class="brand">
+        <img src="assets/Golden Growth G Logo.png" alt="Growvest logo">
+        Grow<span>vest</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="investment-plans.html">Investment Plans</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-button">Investor Login</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">Important Investor Information</span>
+
+      <h1>Understanding the <span>Risks</span></h1>
+
+      <p>
+        Every investment involves risk. Before considering any future
+        investment opportunity through Growvest, it is important to understand
+        the potential risks, uncertainties, and possibility of losing money.
+      </p>
+
+      <div class="updated">
+        Last Updated: December 18, 2026
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRENT STATUS -->
+  <div class="container notice-wrap">
+    <div class="notice">
+      <h2>Important: Growvest Is Currently Under Development</h2>
+      <p>
+        Growvest is developing a proposed pooled investment model focused on
+        real estate and business opportunities. The platform is not currently
+        accepting investments, subscriptions, deposits, or cryptocurrency.
+        No investment offering is being made through this website. Nothing
+        on this page should be interpreted as an invitation or offer to invest.
+      </p>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="container main-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>On This Page</h3>
+
+      <a href="#general">1. General Risk Warning</a>
+      <a href="#loss">2. Loss of Capital</a>
+      <a href="#real-estate">3. Real Estate Risk</a>
+      <a href="#business">4. Business Risk</a>
+      <a href="#pooled">5. Pooled Investment Risk</a>
+      <a href="#liquidity">6. Liquidity Risk</a>
+      <a href="#returns">7. Returns Are Not Guaranteed</a>
+      <a href="#management">8. Management Risk</a>
+      <a href="#market">9. Market and Economic Risk</a>
+      <a href="#regulatory">10. Regulatory Risk</a>
+      <a href="#technology">11. Technology and Cybersecurity</a>
+      <a href="#digital">12. Digital Asset Risk</a>
+      <a href="#tax">13. Tax Considerations</a>
+      <a href="#suitability">14. Investor Suitability</a>
+      <a href="#documents">15. Future Offering Documents</a>
+      <a href="#contact">16. Contact and Updates</a>
+    </aside>
+
+    <!-- DISCLOSURE -->
+    <div class="content">
+
+      <section id="general">
+        <div class="gold-line"></div>
+        <h2>1. General Risk Warning</h2>
+
+        <p>
+          Investing in real estate, private businesses, pooled investment
+          vehicles, or other alternative assets involves significant risks.
+          These investments may be speculative, illiquid, difficult to value,
+          and unsuitable for some investors.
+        </p>
+
+        <p>
+          This disclosure provides general information about risks that may
+          apply to a future Growvest investment offering. It is not a complete
+          description of every possible risk and does not replace the legal
+          offering documents that would apply to an actual investment.
+        </p>
+
+        <p>
+          You should carefully review all applicable documents and seek
+          independent financial, legal, and tax advice before making an
+          investment decision.
+        </p>
+      </section>
+
+      <section id="loss">
+        <h2>2. Risk of Losing Your Investment</h2>
+
+        <div class="risk-card">
+          <h3>You Could Lose Some or All of Your Money</h3>
+          <p>
+            The value of an investment can decrease, and there is no assurance
+            that an investment will generate a profit. You may receive less
+            than the amount you invested, or you may lose your entire
+            investment.
+          </p>
+        </div>
+
+        <p>
+          Unlike insured bank deposits, investment interests are generally
+          not protected against market losses. Any future Growvest investment
+          would involve the possibility of financial loss.
+        </p>
+      </section>
+
+      <section id="real-estate">
+        <h2>3. Real Estate Investment Risk</h2>
+
+        <p>
+          Real estate investments are affected by many factors beyond an
+          investment manager's control. Potential risks include:
+        </p>
+
+        <ul>
+          <li>Declining property values and unfavorable market conditions.</li>
+          <li>Changes in interest rates and financing availability.</li>
+          <li>Unexpected maintenance, repair, and construction expenses.</li>
+          <li>Property damage, environmental issues, and natural disasters.</li>
+          <li>Vacancies, tenant defaults, and reduced rental income.</li>
+          <li>Delays in development, construction, permitting, or approvals.</li>
+          <li>Changes in zoning, property taxes, insurance costs, or local regulations.</li>
+          <li>Difficulty selling properties at an acceptable price or within an expected period.</li>
+        </ul>
+
+        <p>
+          Real estate values and income are not guaranteed. A property may
+          generate less income than expected or become worth less than its
+          purchase or development cost.
+        </p>
+      </section>
+
+      <section id="business">
+        <h2>4. Business Investment Risk</h2>
+
+        <p>
+          Investments in private businesses can involve substantial
+          uncertainty. Businesses may fail to meet their objectives, experience
+          financial difficulties, or become insolvent.
+        </p>
+
+        <p>Potential risks include:</p>
+
+        <ul>
+          <li>Lower-than-expected sales, revenue, or profitability.</li>
+          <li>Competition, changing customer demand, and business disruption.</li>
+          <li>Operational failures, management changes, and staffing problems.</li>
+          <li>Unexpected costs, debt obligations, and limited access to capital.</li>
+          <li>Fraud, litigation, contractual disputes, or regulatory action.</li>
+          <li>Failure of a business to grow, operate, or remain financially viable.</li>
+        </ul>
+
+        <p>
+          There is no guarantee that a business receiving investment capital
+          will succeed or return the capital invested.
+        </p>
+      </section>
+
+      <section id="pooled">
+        <h2>5. Pooled Investment Risk</h2>
+
+        <p>
+          Growvest is exploring a model in which investor capital may be
+          combined into a pooled investment vehicle that allocates funds
+          across multiple real estate and business opportunities.
+        </p>
+
+        <p>
+          Pooling capital may provide exposure to multiple investments, but
+          diversification does not eliminate risk or guarantee a positive
+          outcome.
+        </p>
+
+        <ul>
+          <li>One or more underlying investments may perform poorly.</li>
+          <li>Losses in one investment may reduce the overall value of the pool.</li>
+          <li>The pool may be concentrated in particular industries, regions, or asset types.</li>
+          <li>Investors may have limited control over individual investment decisions.</li>
+          <li>Fees, expenses, and losses may reduce amounts available for distribution.</li>
+          <li>Investors may not be able to choose or directly control the underlying assets.</li>
+        </ul>
+
+        <p>
+          The exact legal structure, investor rights, allocation methodology,
+          governance arrangements, and investment strategy of any future
+          Growvest fund have not been finalized.
+        </p>
+      </section>
+
+      <section id="liquidity">
+        <h2>6. Liquidity and Withdrawal Risk</h2>
+
+        <p>
+          Private real estate and business investments are often difficult to
+          sell quickly. There may be no public market for an investment
+          interest, and a buyer may not be available when an investor wants
+          to sell.
+        </p>
+
+        <p>
+          If Growvest launches a pooled investment vehicle, withdrawals,
+          redemptions, transfers, or distributions may be restricted by the
+          final offering documents and applicable law.
+        </p>
+
+        <p>
+          Investors should be prepared for the possibility that their money
+          may remain invested for an extended period and may not be available
+          when needed.
+        </p>
+      </section>
+
+      <section id="returns">
+        <h2>7. Returns Are Not Guaranteed</h2>
+
+        <div class="risk-card">
+          <h3>No Guaranteed Profit or Interest</h3>
+          <p>
+            Any future return objectives, projections, estimates, examples,
+            or illustrative figures would be hypothetical unless clearly
+            identified and supported by the relevant offering documents.
+            Actual results may be lower, including zero or a loss.
+          </p>
+        </div>
+
+        <p>
+          Past performance, if ever presented, would not guarantee or
+          necessarily indicate future results. No statement on this website
+          should be understood as a promise of fixed income, interest,
+          profit, or repayment.
+        </p>
+
+        <p>
+          The value of an investment and the amount or timing of any
+          distributions may change. Investors may receive no distributions
+          at all.
+        </p>
+      </section>
+
+      <section id="management">
+        <h2>8. Investment Management Risk</h2>
+
+        <p>
+          The results of any future investment vehicle may depend on the
+          decisions, experience, judgment, and execution of its managers,
+          operators, advisers, and service providers.
+        </p>
+
+        <p>
+          Investment decisions may not produce the expected results.
+          Managers may make mistakes, encounter conflicts of interest, or
+          be unable to implement the intended investment strategy.
+        </p>
+
+        <p>
+          Any future offering documents should explain the management
+          structure, decision-making authority, fees, conflicts of interest,
+          and investor protections.
+        </p>
+      </section>
+
+      <section id="market">
+        <h2>9. Market and Economic Risk</h2>
+
+        <p>
+          Economic conditions can affect real estate values, business
+          performance, financing costs, and investment opportunities.
+        </p>
+
+        <p>
+          Inflation, recession, unemployment, interest rate changes,
+          geopolitical events, supply chain disruptions, and changes in
+          consumer spending may negatively affect investment results.
+        </p>
+
+        <p>
+          These factors may occur unexpectedly and may be outside the
+          control of Growvest or any future investment manager.
+        </p>
+      </section>
+
+      <section id="regulatory">
+        <h2>10. Legal and Regulatory Risk</h2>
+
+        <p>
+          Investment funds, securities offerings, investment advisers,
+          financial intermediaries, and payment arrangements may be subject
+          to federal, state, and other applicable laws and regulations.
+        </p>
+
+        <p>
+          Changes in laws, regulations, interpretations, or enforcement
+          practices may increase costs, restrict activities, delay
+          transactions, or affect the operation of a future investment
+          vehicle.
+        </p>
+
+        <p>
+          The regulatory structure and legal requirements applicable to
+          any future Growvest offering must be determined before that
+          offering is launched. The existence of this website does not
+          represent regulatory approval, registration, or authorization.
+        </p>
+      </section>
+
+      <section id="technology">
+        <h2>11. Technology and Cybersecurity Risk</h2>
+
+        <p>
+          Online investment platforms depend on technology systems,
+          software, networks, hosting providers, and third-party services.
+          These systems may experience interruptions, technical failures,
+          unauthorized access, or cyberattacks.
+        </p>
+
+        <p>Potential risks include:</p>
+
+        <ul>
+          <li>Website or service interruptions.</li>
+          <li>Unauthorized access to accounts or personal information.</li>
+          <li>Data loss, system errors, or inaccurate records.</li>
+          <li>Phishing, impersonation, and fraudulent communications.</li>
+          <li>Failures or vulnerabilities in third-party technology providers.</li>
+        </ul>
+
+        <p>
+          No online system can be guaranteed to be completely secure.
+          Users should protect their account credentials and never share
+          passwords, private keys, or wallet recovery phrases.
+        </p>
+      </section>
+
+      <section id="digital">
+        <h2>12. Digital Asset and Cryptocurrency Risk</h2>
+
+        <p>
+          If digital asset payment or distribution features are introduced
+          in the future, they may involve additional risks, including price
+          volatility, network congestion, transaction errors, cyber theft,
+          wallet compromise, and changes in applicable regulations.
+        </p>
+
+        <p>
+          Cryptocurrency transactions may be irreversible. Sending digital
+          assets to an incorrect or fraudulent address may result in
+          permanent loss.
+        </p>
+
+        <p>
+          Growvest is not currently accepting cryptocurrency deposits.
+          Do not send Bitcoin, Ethereum, stablecoins, or any other digital
+          assets to an address claiming to represent Growvest.
+        </p>
+
+        <p>
+          Never provide anyone with your wallet seed phrase or private keys.
+        </p>
+      </section>
+
+      <section id="tax">
+        <h2>13. Tax Considerations</h2>
+
+        <p>
+          Investment income, gains, losses, and distributions may have tax
+          consequences. Tax treatment may depend on the legal structure of
+          a future investment vehicle, the investor's circumstances, and
+          applicable tax laws.
+        </p>
+
+        <p>
+          Growvest does not provide personal tax advice. Investors should
+          consult an independent qualified tax professional before making
+          an investment decision.
+        </p>
+      </section>
+
+      <section id="suitability">
+        <h2>14. Investor Suitability</h2>
+
+        <p>
+          An investment may not be appropriate for every person. Investors
+          should consider their financial situation, investment objectives,
+          time horizon, liquidity needs, and ability to withstand losses.
+        </p>
+
+        <p>
+          Do not invest money that you cannot afford to lose or that you
+          may need for essential living expenses, emergencies, debt
+          payments, or other near-term financial obligations.
+        </p>
+
+        <p>
+          Any future Growvest offering will be subject to its own eligibility
+          requirements, legal structure, and subscription procedures.
+          A proposed minimum investment amount does not establish eligibility
+          or guarantee that an offering will be available to the public.
+        </p>
+      </section>
+
+      <section id="documents">
+        <h2>15. Future Offering Documents</h2>
+
+        <p>
+          This webpage is a general risk disclosure for informational
+          purposes. It is not a prospectus, private placement memorandum,
+          subscription agreement, investment contract, or complete
+          statement of the terms of any security.
+        </p>
+
+        <p>
+          If Growvest launches an investment offering, prospective investors
+          should review the applicable legal documents carefully. Those
+          documents should describe the actual investment structure,
+          material risks, fees, expenses, investor rights, transfer
+          restrictions, conflicts of interest, and other relevant terms.
+        </p>
+
+        <p>
+          If this general disclosure conflicts with the terms of a future
+          legally issued offering document, the applicable offering
+          documents and governing law will control.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>16. Contact and Updates</h2>
+
+        <p>
+          Growvest may update this risk disclosure as its business model,
+          technology, legal structure, or proposed services develop.
+          Visitors should review the latest version before relying on
+          information published on this website.
+        </p>
+
+        <p>
+          For general questions about this website or its development,
+          please visit the <a href="contact.html">Contact page</a>.
+        </p>
+
+        <div class="final-warning">
+          <h2>Invest With Care. Understand the Risks.</h2>
+
+          <p>
+            All investments involve uncertainty. You should never make an
+            investment decision based solely on website content, marketing
+            materials, projected returns, or statements that have not been
+            verified through the applicable legal offering documents.
+          </p>
+
+          <p>
+            Take time to understand the risks, ask questions, and obtain
+            independent professional advice before investing.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <div class="footer-brand">Grow<span>vest</span></div>
+
+          <p>
+            Invest in Possibility. Grow with Purpose.
+            Growvest is developing a platform focused on pooled
+            investment opportunities in real estate and businesses.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Growvest</a>
+          <a href="investment-plans.html">Investment Plans</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <h3>Legal</h3>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="risk-disclosure.html">Risk Disclosure</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Growvest. All rights reserved.</span>
+        <span>Invest in Possibility. Grow with Purpose.</span>
+      </div>
+
+      <p class="disclaimer">
+        IMPORTANT: Growvest is under development and is not currently
+        accepting investments, subscriptions, deposits, or cryptocurrency.
+        This website is for general informational purposes only and does
+        not constitute an offer to sell or a solicitation of an offer to
+        buy any security or investment product. Any future offering will
+        be made only through applicable legal offering documents and in
+        accordance with applicable laws. Investments involve risk,
+        including possible loss of principal. No return is guaranteed.
+      </p>
+
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    menuToggle.addEventListener('click', function () {
+      const isOpen = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute(
+        'aria-label',
+        isOpen ? 'Close navigation' : 'Open navigation'
+      );
+    });
+
+    document.querySelectorAll('#mainNav a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation');
+      });
+    });
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+```
