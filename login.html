@@ -1,26 +1,22 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#081426">
-  <meta name="description" content="Connect your crypto wallet to securely access your Growvest investor dashboard.">
-
-  <title>Connect Wallet | Growvest</title>
+  <meta name="theme-color" content="#071426">
+  <title>Investor Login | Growvest</title>
+  <meta name="description" content="Securely connect your wallet to access your Growvest investor dashboard.">
 
   <style>
     :root {
-      --navy: #081426;
+      --navy: #071426;
       --navy-light: #10233d;
-      --gold: #d6ad5c;
-      --gold-light: #f0d28e;
+      --gold: #d9ad55;
+      --gold-light: #f1d28d;
       --white: #ffffff;
-      --muted: #aeb9c9;
-      --background: #f4f6fa;
-      --text: #172337;
-      --green: #249568;
-      --red: #d9534f;
+      --muted: #aab6c6;
+      --border: rgba(255,255,255,.12);
     }
 
     * {
@@ -30,42 +26,32 @@
     }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--background);
-      color: var(--text);
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(217,173,85,.12), transparent 32%),
+        linear-gradient(135deg, #061020, #0b1c32 55%, #071426);
+      color: var(--white);
     }
 
     a {
+      color: inherit;
       text-decoration: none;
     }
 
-    /* HEADER */
-
     header {
-      background: var(--navy);
-      padding: 19px 0;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1160px;
-      margin: auto;
-    }
-
-    .navbar {
+      width: 100%;
+      padding: 24px 7%;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      border-bottom: 1px solid var(--border);
     }
 
     .logo {
-      color: white;
-      font-size: 27px;
+      font-size: 25px;
       font-weight: 800;
-      letter-spacing: -1px;
+      letter-spacing: 1px;
     }
 
     .logo span {
@@ -73,287 +59,185 @@
     }
 
     .back-link {
-      color: #d5dce7;
+      color: var(--muted);
       font-size: 14px;
     }
 
     .back-link:hover {
-      color: var(--gold);
+      color: var(--gold-light);
     }
-
-    /* MAIN */
 
     main {
-      flex: 1;
+      min-height: calc(100vh - 85px);
       display: flex;
-      justify-content: center;
       align-items: center;
-      padding: 55px 20px;
-    }
-
-    .login-wrapper {
-      width: 100%;
-      max-width: 490px;
+      justify-content: center;
+      padding: 45px 20px;
     }
 
     .login-card {
-      background: white;
-      border-radius: 15px;
-      padding: 42px;
-      box-shadow: 0 12px 45px rgba(10,25,45,.09);
-      border: 1px solid #e8edf3;
-    }
-
-    .brand-symbol {
-      width: 64px;
-      height: 64px;
-      background: var(--navy);
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      font-size: 31px;
-      margin: 0 auto 22px;
-    }
-
-    .login-heading {
-      text-align: center;
+      width: 100%;
+      max-width: 475px;
+      padding: 42px 35px;
+      background: rgba(13, 31, 53, .94);
+      border: 1px solid rgba(217,173,85,.25);
+      border-radius: 20px;
+      box-shadow: 0 25px 80px rgba(0,0,0,.35);
     }
 
     .eyebrow {
-      color: #a77b2d;
-      font-size: 11px;
-      letter-spacing: 3px;
-      font-weight: bold;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
       text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 31px;
       margin-bottom: 12px;
     }
 
-    .login-heading h1 {
-      color: var(--navy);
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .login-heading p {
-      color: #748094;
+    .intro {
+      color: var(--muted);
+      text-align: center;
       font-size: 14px;
       line-height: 1.7;
+      margin-bottom: 30px;
     }
 
-    .divider {
-      height: 1px;
-      background: #edf0f4;
-      margin: 28px 0;
+    .wallet-box {
+      background: rgba(255,255,255,.035);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 20px;
+      margin-bottom: 18px;
     }
 
-    /* WALLET BUTTONS */
+    .wallet-box h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
 
-    .wallet-label {
-      font-size: 13px;
-      font-weight: bold;
-      color: var(--navy);
-      margin-bottom: 13px;
+    .wallet-box p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .wallet-button,
+    .verify-button {
+      width: 100%;
+      min-height: 52px;
+      border: none;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      transition: .2s;
     }
 
     .wallet-button {
-      width: 100%;
-      padding: 16px;
-      border-radius: 8px;
-      border: 1px solid #e0e6ee;
-      background: white;
       color: var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      cursor: pointer;
-      margin-bottom: 12px;
-      transition: .25s;
-      font-size: 14px;
-      font-weight: bold;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      margin-top: 17px;
     }
 
-    .wallet-button:hover:not(:disabled) {
-      border-color: var(--gold);
-      background: #fffdf8;
+    .wallet-button:hover,
+    .verify-button:hover {
       transform: translateY(-2px);
+      filter: brightness(1.06);
     }
 
-    .wallet-button:disabled {
-      opacity: .55;
+    .verify-button {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      margin-top: 12px;
+    }
+
+    button:disabled {
+      opacity: .5;
       cursor: not-allowed;
+      transform: none;
     }
 
-    .wallet-left {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-    }
-
-    .wallet-icon {
-      width: 39px;
-      height: 39px;
-      border-radius: 9px;
-      background: #f0f2f6;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      font-size: 21px;
-    }
-
-    .wallet-arrow {
-      color: #929dad;
-      font-size: 20px;
-    }
-
-    /* STATUS */
-
-    .status {
+    .wallet-status {
       display: none;
-      padding: 14px;
-      margin-top: 18px;
-      border-radius: 7px;
-      font-size: 13px;
+      margin-top: 16px;
+      padding: 13px;
+      background: rgba(255,255,255,.045);
+      border-radius: 8px;
+      font-size: 12px;
+      color: var(--muted);
       line-height: 1.6;
       overflow-wrap: anywhere;
     }
 
-    .status.info {
+    .wallet-status strong {
       display: block;
-      background: #edf4fc;
-      color: #285b8b;
-      border: 1px solid #d3e4f6;
+      color: var(--gold-light);
+      margin-bottom: 5px;
     }
 
-    .status.success {
-      display: block;
-      background: #eaf7f0;
-      color: #24734f;
-      border: 1px solid #c9ead8;
-    }
-
-    .status.error {
-      display: block;
-      background: #fff0ef;
-      color: #b33e38;
-      border: 1px solid #f2cfcc;
-    }
-
-    /* WALLET ADDRESS */
-
-    .connected-box {
+    .message {
       display: none;
-      background: #f5f8fb;
-      padding: 17px;
-      border-radius: 9px;
-      margin-top: 20px;
-      border: 1px solid #e4eaf0;
-    }
-
-    .connected-title {
+      padding: 12px;
+      margin-top: 15px;
+      border-radius: 8px;
       font-size: 13px;
-      font-weight: bold;
-      color: var(--green);
-      margin-bottom: 10px;
+      line-height: 1.5;
     }
 
-    .wallet-address {
-      font-size: 12px;
-      color: #647184;
-      overflow-wrap: anywhere;
-      margin-bottom: 15px;
+    .message.error {
+      display: block;
+      color: #ffb8b8;
+      background: rgba(255,70,70,.09);
+      border: 1px solid rgba(255,70,70,.2);
     }
 
-    .verify-button,
-    .disconnect-button {
-      width: 100%;
-      border: none;
-      border-radius: 6px;
-      padding: 13px;
-      cursor: pointer;
-      font-size: 13px;
-      font-weight: bold;
+    .message.success {
+      display: block;
+      color: #a8e7c0;
+      background: rgba(50,190,110,.09);
+      border: 1px solid rgba(50,190,110,.2);
     }
-
-    .verify-button {
-      background: var(--gold);
-      color: var(--navy);
-    }
-
-    .verify-button:hover {
-      background: var(--gold-light);
-    }
-
-    .disconnect-button {
-      background: #e9edf2;
-      color: #475467;
-      margin-top: 9px;
-    }
-
-    /* SECURITY */
 
     .security-note {
-      display: flex;
-      gap: 12px;
-      background: #f8f9fb;
-      padding: 15px;
-      border-radius: 8px;
-      margin-top: 23px;
-    }
-
-    .security-icon {
-      font-size: 19px;
-    }
-
-    .security-note p {
-      color: #748094;
+      margin-top: 24px;
+      padding-top: 19px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
       font-size: 11px;
       line-height: 1.7;
-    }
-
-    .security-note strong {
-      color: var(--navy);
-    }
-
-    .bottom-links {
       text-align: center;
-      margin-top: 23px;
-      color: #788598;
-      font-size: 13px;
     }
 
-    .bottom-links a {
-      color: #a77b2d;
-      font-weight: bold;
+    .security-note span {
+      color: var(--gold-light);
     }
-
-    /* FOOTER */
 
     footer {
-      background: #050d19;
-      color: #8995a6;
       text-align: center;
       padding: 20px;
-      font-size: 12px;
+      color: #8794a6;
+      font-size: 11px;
     }
 
-    footer a {
-      color: var(--gold);
-    }
-
-    @media(max-width: 550px) {
+    @media(max-width: 480px) {
       .login-card {
-        padding: 28px 21px;
+        padding: 32px 22px;
       }
 
-      .login-heading h1 {
+      h1 {
         font-size: 26px;
       }
 
-      main {
-        padding: 35px 15px;
+      header {
+        padding: 20px;
       }
     }
   </style>
@@ -361,416 +245,389 @@
 
 <body>
 
-  <!-- HEADER -->
-  <header>
-    <div class="container navbar">
+<header>
+  <a href="index.html" class="logo">GROW<span>VEST</span></a>
+  <a href="index.html" class="back-link">← Back to Home</a>
+</header>
 
-      <a href="index.html" class="logo">
-        Grow<span>vest</span>
-      </a>
+<main>
+  <section class="login-card">
 
-      <a href="index.html" class="back-link">
-        ← Back to Home
-      </a>
+    <div class="eyebrow">Investor Access</div>
 
-    </div>
-  </header>
+    <h1>Welcome Back</h1>
 
-  <!-- LOGIN -->
-  <main>
+    <p class="intro">
+      Connect your cryptocurrency wallet securely to access
+      your Growvest investor dashboard.
+    </p>
 
-    <div class="login-wrapper">
+    <div class="wallet-box">
+      <h3>Connect Your Wallet</h3>
+      <p>
+        Choose your preferred wallet from the secure wallet
+        selection window.
+      </p>
 
-      <div class="login-card">
+      <!-- Reown AppKit connection button -->
+      <appkit-button></appkit-button>
 
-        <div class="brand-symbol">G</div>
-
-        <div class="login-heading">
-
-          <div class="eyebrow">Investor Access</div>
-
-          <h1>Welcome to Growvest</h1>
-
-          <p>
-            Connect your crypto wallet to access your investor
-            dashboard and manage your investment account.
-          </p>
-
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="wallet-label">
-          Choose your wallet
-        </div>
-
-        <!-- METAMASK -->
-        <button class="wallet-button" id="metaMaskButton">
-
-          <span class="wallet-left">
-            <span class="wallet-icon">🦊</span>
-            <span>MetaMask</span>
-          </span>
-
-          <span class="wallet-arrow">›</span>
-
-        </button>
-
-        <!-- WALLETCONNECT -->
-        <button class="wallet-button" id="walletConnectButton">
-
-          <span class="wallet-left">
-            <span class="wallet-icon">🔗</span>
-            <span>WalletConnect</span>
-          </span>
-
-          <span class="wallet-arrow">›</span>
-
-        </button>
-
-        <!-- STATUS -->
-        <div class="status" id="statusMessage" role="status" aria-live="polite"></div>
-
-        <!-- CONNECTED WALLET -->
-        <div class="connected-box" id="connectedBox">
-
-          <div class="connected-title">
-            ✓ Wallet Connected
-          </div>
-
-          <div class="wallet-address" id="walletAddress"></div>
-
-          <button class="verify-button" id="verifyButton">
-            Verify Wallet Ownership
-          </button>
-
-          <button class="disconnect-button" id="disconnectButton">
-            Disconnect Wallet
-          </button>
-
-        </div>
-
-        <!-- SECURITY NOTICE -->
-        <div class="security-note">
-
-          <div class="security-icon">🔒</div>
-
-          <p>
-            <strong>Your wallet security matters.</strong>
-            Growvest will never ask for your private key or
-            recovery phrase. Wallet verification uses a message
-            signature. Always read the message before signing.
-          </p>
-
-        </div>
-
-        <div class="bottom-links">
-          New to Growvest?
-          <a href="register.html">Learn how to get started</a>
-        </div>
-
+      <div class="wallet-status" id="walletStatus">
+        <strong>Wallet connected</strong>
+        <span id="walletAddress"></span>
       </div>
-
     </div>
 
-  </main>
+    <button class="verify-button" id="verifyButton" disabled>
+      Verify Wallet & Continue
+    </button>
 
-  <!-- FOOTER -->
-  <footer>
-    © <span id="year"></span> Growvest. All rights reserved.
-    <br><br>
-    <a href="privacy.html">Privacy Policy</a> |
-    <a href="terms.html">Terms of Service</a> |
-    <a href="risk-disclosure.html">Risk Disclosure</a>
-  </footer>
+    <div id="message" class="message"></div>
 
-  <!-- WALLET LOGIN SCRIPT -->
-  <script type="module">
+    <div class="security-note">
+      <span>Secure Wallet Authentication</span><br>
+      Growvest will never ask for your wallet recovery phrase,
+      private keys, or password. You will only be asked to sign
+      a verification message.
+    </div>
 
-    const metaMaskButton =
-      document.getElementById("metaMaskButton");
+  </section>
+</main>
 
-    const walletConnectButton =
-      document.getElementById("walletConnectButton");
+<footer>
+  © <span id="year"></span> Growvest. All rights reserved.
+</footer>
 
-    const verifyButton =
-      document.getElementById("verifyButton");
+<!-- Reown AppKit CDN -->
+<script src="https://cdn.reown.com/appkit/latest/wagmi.js"></script>
 
-    const disconnectButton =
-      document.getElementById("disconnectButton");
+<script>
+/* =====================================================
+   GROWVEST LOGIN CONFIGURATION
+===================================================== */
 
-    const connectedBox =
-      document.getElementById("connectedBox");
+/*
+  1. Create a project at:
+     https://cloud.reown.com/
 
-    const walletAddress =
-      document.getElementById("walletAddress");
+  2. Copy your Project ID.
 
-    const statusMessage =
-      document.getElementById("statusMessage");
+  3. Paste it below.
+*/
 
-    let provider = null;
-    let currentAddress = null;
+const REOWN_PROJECT_ID = "YOUR_REOWN_PROJECT_ID";
 
-    // BACKEND CONFIGURATION
-    // Replace this URL with your actual authentication API.
-    const AUTH_API = "/api/auth";
+/*
+  Your authentication backend.
 
-    function showStatus(message, type) {
-      statusMessage.textContent = message;
-      statusMessage.className = "status " + type;
+  This backend must implement:
+  POST /api/auth/challenge
+  POST /api/auth/verify
+
+  Do not use this page without a real backend.
+*/
+
+const AUTH_API = "/api/auth";
+
+const DASHBOARD_PAGE = "dashboard.html";
+
+
+/* =====================================================
+   PAGE ELEMENTS
+===================================================== */
+
+const verifyButton = document.getElementById("verifyButton");
+const walletStatus = document.getElementById("walletStatus");
+const walletAddressElement = document.getElementById("walletAddress");
+const messageElement = document.getElementById("message");
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+let appKit = null;
+let connectedAddress = null;
+let connectedProvider = null;
+
+
+/* =====================================================
+   MESSAGE DISPLAY
+===================================================== */
+
+function showMessage(message, type = "error") {
+  messageElement.textContent = message;
+  messageElement.className = "message " + type;
+}
+
+function clearMessage() {
+  messageElement.textContent = "";
+  messageElement.className = "message";
+}
+
+function shortenAddress(address) {
+  return address.slice(0, 6) + "..." + address.slice(-4);
+}
+
+
+/* =====================================================
+   INITIALIZE REOWN APPKIT
+===================================================== */
+
+async function initializeWallet() {
+
+  if (
+    !REOWN_PROJECT_ID ||
+    REOWN_PROJECT_ID === "YOUR_REOWN_PROJECT_ID"
+  ) {
+    showMessage(
+      "Add your Reown Project ID in login.html before connecting wallets."
+    );
+    return;
+  }
+
+  if (!window.AppKit) {
+    showMessage(
+      "Wallet connection service could not load. Please refresh and try again."
+    );
+    return;
+  }
+
+  try {
+
+    appKit = window.AppKit.createAppKit({
+
+      projectId: REOWN_PROJECT_ID,
+
+      networks: [
+        window.AppKit.mainnet,
+        window.AppKit.base
+      ],
+
+      defaultNetwork: window.AppKit.base,
+
+      metadata: {
+        name: "Growvest",
+        description: "Growvest Investor Portal",
+        url: window.location.origin,
+        icons: []
+      },
+
+      features: {
+        analytics: true
+      }
+
+    });
+
+    /*
+      Reown's wallet selector provides the connection interface.
+      Users can choose a supported wallet from the modal.
+    */
+
+    console.log("Growvest wallet service initialized.");
+
+    /*
+      Listen for connection state changes.
+      AppKit exposes account subscription on its instance.
+    */
+
+    if (typeof appKit.subscribeAccount === "function") {
+      appKit.subscribeAccount((account) => {
+        if (account && account.isConnected && account.address) {
+          updateConnectedWallet(account.address);
+        } else {
+          resetConnectedWallet();
+        }
+      });
     }
 
-    function shortenAddress(address) {
-      return address.slice(0, 6) +
-        "..." +
-        address.slice(-4);
+  } catch (error) {
+
+    console.error("Wallet initialization error:", error);
+
+    showMessage(
+      "Unable to initialize wallet connection. Please try again."
+    );
+  }
+}
+
+
+/* =====================================================
+   UPDATE WALLET CONNECTION
+===================================================== */
+
+function updateConnectedWallet(address) {
+
+  connectedAddress = address;
+
+  walletAddressElement.textContent = shortenAddress(address);
+
+  walletStatus.style.display = "block";
+
+  verifyButton.disabled = false;
+
+  clearMessage();
+}
+
+function resetConnectedWallet() {
+
+  connectedAddress = null;
+  connectedProvider = null;
+
+  walletStatus.style.display = "none";
+
+  verifyButton.disabled = true;
+}
+
+
+/* =====================================================
+   VERIFY WALLET OWNERSHIP
+===================================================== */
+
+verifyButton.addEventListener("click", async function() {
+
+  clearMessage();
+
+  if (!connectedAddress || !appKit) {
+    showMessage("Please connect your wallet first.");
+    return;
+  }
+
+  verifyButton.disabled = true;
+  verifyButton.textContent = "Verifying Wallet...";
+
+  try {
+
+    /*
+      STEP 1:
+      Request a one-time authentication challenge
+      from your secure backend.
+    */
+
+    const challengeResponse = await fetch(
+      AUTH_API + "/challenge",
+      {
+        method: "POST",
+        credentials: "include",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          address: connectedAddress
+        })
+      }
+    );
+
+    if (!challengeResponse.ok) {
+      throw new Error(
+        "Could not create a verification challenge."
+      );
     }
 
-    function setConnected(address, walletProvider) {
-      currentAddress = address;
-      provider = walletProvider;
+    const challenge = await challengeResponse.json();
 
-      walletAddress.textContent =
-        "Connected address: " + address;
+    if (!challenge.message || !challenge.nonce) {
+      throw new Error(
+        "The server returned an invalid verification challenge."
+      );
+    }
 
-      connectedBox.style.display = "block";
+    /*
+      STEP 2:
+      Obtain the provider from Reown AppKit.
+      Ask the connected wallet to sign the server message.
+    */
 
-      metaMaskButton.style.display = "none";
-      walletConnectButton.style.display = "none";
+    const provider = await appKit.getWalletProvider();
 
-      showStatus(
-        "Wallet connected: " + shortenAddress(address) +
-        ". Verify ownership to continue.",
+    if (!provider || typeof provider.request !== "function") {
+      throw new Error(
+        "Could not access your connected wallet. Please reconnect."
+      );
+    }
+
+    const signature = await provider.request({
+      method: "personal_sign",
+      params: [
+        challenge.message,
+        connectedAddress
+      ]
+    });
+
+    /*
+      STEP 3:
+      Send the signature to the backend.
+      The backend must verify it cryptographically.
+    */
+
+    const verificationResponse = await fetch(
+      AUTH_API + "/verify",
+      {
+        method: "POST",
+        credentials: "include",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          address: connectedAddress,
+          signature: signature,
+          nonce: challenge.nonce
+        })
+      }
+    );
+
+    if (!verificationResponse.ok) {
+      throw new Error(
+        "Wallet verification failed. Please try again."
+      );
+    }
+
+    const result = await verificationResponse.json();
+
+    /*
+      STEP 4:
+      Only redirect when the backend confirms
+      successful authentication.
+    */
+
+    if (result.authenticated === true) {
+
+      showMessage(
+        "Wallet verified. Opening your investor dashboard...",
         "success"
       );
+
+      window.location.href = DASHBOARD_PAGE;
+
+      return;
     }
 
-    // CONNECT METAMASK
-    async function connectMetaMask() {
-
-      if (!window.ethereum) {
-        showStatus(
-          "MetaMask was not detected. Install MetaMask or choose WalletConnect.",
-          "error"
-        );
-
-        return;
-      }
-
-      try {
-
-        metaMaskButton.disabled = true;
-
-        showStatus(
-          "Waiting for wallet connection...",
-          "info"
-        );
-
-        const accounts =
-          await window.ethereum.request({
-            method: "eth_requestAccounts"
-          });
-
-        if (!accounts || !accounts.length) {
-          throw new Error("No wallet account was returned.");
-        }
-
-        setConnected(accounts[0], window.ethereum);
-
-      } catch (error) {
-
-        showStatus(
-          error.message || "Wallet connection failed.",
-          "error"
-        );
-
-      } finally {
-
-        metaMaskButton.disabled = false;
-
-      }
-    }
-
-    // CONNECT WALLETCONNECT
-    async function connectWalletConnect() {
-
-      showStatus(
-        "WalletConnect requires a configured Reown project. Please connect it to enable this option.",
-        "info"
-      );
-
-    }
-
-    // VERIFY WALLET OWNERSHIP
-    async function verifyWallet() {
-
-      if (!provider || !currentAddress) {
-        showStatus("Please connect your wallet first.", "error");
-        return;
-      }
-
-      try {
-
-        verifyButton.disabled = true;
-
-        showStatus(
-          "Requesting a secure verification message...",
-          "info"
-        );
-
-        // Request a one-time challenge from the server.
-        const challengeResponse = await fetch(
-          AUTH_API + "/challenge",
-          {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
-              address: currentAddress
-            })
-          }
-        );
-
-        if (!challengeResponse.ok) {
-          throw new Error(
-            "Authentication server is unavailable. Please try again later."
-          );
-        }
-
-        const challenge = await challengeResponse.json();
-
-        if (!challenge.message || !challenge.nonce) {
-          throw new Error("Invalid verification challenge.");
-        }
-
-        showStatus(
-          "Review the wallet message and sign it to verify ownership. This signature should not authorize a transaction.",
-          "info"
-        );
-
-        // Sign the server-generated message.
-        const signature = await provider.request({
-          method: "personal_sign",
-          params: [
-            "0x" + Array.from(
-              new TextEncoder().encode(challenge.message)
-            ).map(b => b.toString(16).padStart(2, "0")).join(""),
-            currentAddress
-          ]
-        });
-
-        // Submit the signature for server verification.
-        const verifyResponse = await fetch(
-          AUTH_API + "/verify",
-          {
-            method: "POST",
-            credentials: "include",
-            headers: {
-              "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
-              address: currentAddress,
-              signature: signature,
-              nonce: challenge.nonce
-            })
-          }
-        );
-
-        const result = await verifyResponse.json();
-
-        if (!verifyResponse.ok || !result.authenticated) {
-          throw new Error(
-            result.message || "Wallet verification failed."
-          );
-        }
-
-        showStatus(
-          "Wallet verified. Opening your investor dashboard...",
-          "success"
-        );
-
-        // The server must have established a secure session
-        // and confirmed any required investor eligibility.
-        window.location.href = "dashboard.html";
-
-      } catch (error) {
-
-        showStatus(
-          error.message || "Verification was unsuccessful.",
-          "error"
-        );
-
-      } finally {
-
-        verifyButton.disabled = false;
-
-      }
-    }
-
-    // DISCONNECT WALLET
-    async function disconnectWallet() {
-
-      currentAddress = null;
-      provider = null;
-
-      connectedBox.style.display = "none";
-
-      metaMaskButton.style.display = "flex";
-      walletConnectButton.style.display = "flex";
-
-      showStatus("Wallet disconnected from this page.", "info");
-
-    }
-
-    // EVENT LISTENERS
-    metaMaskButton.addEventListener(
-      "click",
-      connectMetaMask
+    throw new Error(
+      result.message || "Your wallet could not be authenticated."
     );
 
-    walletConnectButton.addEventListener(
-      "click",
-      connectWalletConnect
+  } catch (error) {
+
+    console.error("Authentication error:", error);
+
+    showMessage(
+      error.message || "Unable to verify wallet ownership."
     );
 
-    verifyButton.addEventListener(
-      "click",
-      verifyWallet
-    );
+    verifyButton.disabled = false;
+    verifyButton.textContent = "Verify Wallet & Continue";
 
-    disconnectButton.addEventListener(
-      "click",
-      disconnectWallet
-    );
+  }
 
-    // HANDLE ACCOUNT CHANGES
-    if (window.ethereum) {
+});
 
-      window.ethereum.on("accountsChanged", function(accounts) {
 
-        if (accounts.length) {
-          setConnected(accounts[0], window.ethereum);
-        } else {
-          disconnectWallet();
-        }
+/* =====================================================
+   START
+===================================================== */
 
-      });
+initializeWallet();
 
-      window.ethereum.on("chainChanged", function() {
-        showStatus(
-          "Network changed. Please verify your wallet again.",
-          "info"
-        );
-      });
-
-    }
-
-    // COPYRIGHT YEAR
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-
-  </script>
+</script>
 
 </body>
 </html>
+```
