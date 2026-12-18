@@ -1,0 +1,877 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Read the Growvest Privacy Policy to understand how information may be collected, used, protected, and shared.">
+
+  <title>Privacy Policy | Growvest</title>
+
+  <style>
+    :root {
+      --navy: #071b2e;
+      --navy-light: #102c43;
+      --gold: #c9a45c;
+      --gold-light: #e2c783;
+      --white: #ffffff;
+      --text: #263849;
+      --muted: #788695;
+      --background: #f4f6f8;
+      --border: #e3e8ed;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: #987538;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .navbar {
+      min-height: 78px;
+      padding: 0 7%;
+      background: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: white;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo img {
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #d7e0e8;
+      font-size: 13px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-light);
+    }
+
+    .nav-button {
+      padding: 10px 18px;
+      background: var(--gold);
+      color: var(--navy) !important;
+      border-radius: 5px;
+      font-weight: 800;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(7, 27, 46, 0.91), rgba(7, 27, 46, 0.95)),
+        url("assets/Golden Hour Skyline Reflection(1).png");
+      background-size: cover;
+      background-position: center;
+      padding: 75px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-label {
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 5vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #c4d0da;
+      font-size: 14px;
+    }
+
+    .page-container {
+      max-width: 1100px;
+      margin: 55px auto 80px;
+      padding: 0 22px;
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .sidebar {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 24px 20px;
+      position: sticky;
+      top: 25px;
+    }
+
+    .sidebar h3 {
+      color: var(--navy);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #657585;
+      font-size: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid #f0f2f4;
+    }
+
+    .sidebar a:hover {
+      color: #987538;
+    }
+
+    .policy {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 42px;
+      min-width: 0;
+    }
+
+    .policy-meta {
+      background: #f8f9fa;
+      border-left: 3px solid var(--gold);
+      padding: 15px 18px;
+      margin-bottom: 32px;
+      color: #71808e;
+      font-size: 12px;
+    }
+
+    .policy h2 {
+      color: var(--navy);
+      font-size: 21px;
+      margin: 35px 0 12px;
+      line-height: 1.4;
+      scroll-margin-top: 25px;
+    }
+
+    .policy h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .policy h3 {
+      color: var(--navy-light);
+      font-size: 15px;
+      margin: 20px 0 8px;
+    }
+
+    .policy p {
+      color: #647382;
+      font-size: 13px;
+      margin-bottom: 13px;
+    }
+
+    .policy ul {
+      padding-left: 23px;
+      margin: 10px 0 17px;
+    }
+
+    .policy li {
+      color: #647382;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .notice {
+      padding: 17px 20px;
+      border: 1px solid #eadbb8;
+      background: #fcf8ee;
+      border-radius: 7px;
+      margin: 25px 0;
+    }
+
+    .notice strong {
+      color: #80632d;
+      font-size: 13px;
+    }
+
+    .notice p {
+      margin: 5px 0 0;
+      color: #766b56;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    footer {
+      background: #041321;
+      color: #9eacb8;
+      padding: 35px 7%;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-brand {
+      color: white;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: #aab6c0;
+      font-size: 12px;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 25px;
+      padding-top: 20px;
+      font-size: 11px;
+    }
+
+    @media (max-width: 850px) {
+      .page-container {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 20px;
+      }
+
+      .policy {
+        padding: 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .logo {
+        font-size: 21px;
+      }
+
+      .logo img {
+        width: 36px;
+        height: 36px;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 60px 20px;
+      }
+
+      .page-container {
+        margin-top: 30px;
+        padding: 0 12px;
+      }
+
+      .policy {
+        padding: 24px 20px;
+      }
+
+      .sidebar nav {
+        grid-template-columns: 1fr;
+      }
+
+      .policy h2 {
+        font-size: 19px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+      <img src="assets/Golden Growth G Logo.png" alt="Growvest logo">
+      GROWVEST
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="nav-button">Sign In</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-label">Your privacy matters</div>
+    <h1>Privacy Policy</h1>
+    <p>How Growvest may collect, use, protect, and share information.</p>
+  </section>
+
+  <main class="page-container">
+
+    <!-- TABLE OF CONTENTS -->
+    <aside class="sidebar">
+      <h3>On this page</h3>
+
+      <nav>
+        <a href="#introduction">1. Introduction</a>
+        <a href="#information">2. Information We Collect</a>
+        <a href="#collection">3. How We Collect Information</a>
+        <a href="#use">4. How We Use Information</a>
+        <a href="#sharing">5. Information Sharing</a>
+        <a href="#cookies">6. Cookies and Analytics</a>
+        <a href="#security">7. Data Security</a>
+        <a href="#retention">8. Data Retention</a>
+        <a href="#rights">9. Your Privacy Rights</a>
+        <a href="#children">10. Children's Privacy</a>
+        <a href="#crypto">11. Digital Assets</a>
+        <a href="#third-party">12. Third-Party Services</a>
+        <a href="#changes">13. Policy Changes</a>
+        <a href="#contact">14. Contact Information</a>
+      </nav>
+    </aside>
+
+    <!-- PRIVACY POLICY -->
+    <article class="policy">
+
+      <div class="policy-meta">
+        <strong>Effective date:</strong> December 18, 2026<br>
+        <strong>Last updated:</strong> December 18, 2026<br>
+        <strong>Website:</strong> Growvest
+      </div>
+
+      <div class="notice">
+        <strong>Important notice: Growvest is under development.</strong>
+        <p>
+          Growvest is not currently accepting investments, subscriptions,
+          deposits, or cryptocurrency transfers. The descriptions below
+          explain how information may be handled as the platform develops.
+          Actual data collection and processing will depend on the services
+          that are implemented and made available.
+        </p>
+      </div>
+
+      <h2 id="introduction">1. Introduction</h2>
+
+      <p>
+        Growvest ("Growvest," "we," "our," or "us") respects your privacy
+        and is committed to handling personal information responsibly.
+        This Privacy Policy explains how information may be collected,
+        used, stored, disclosed, and protected when you visit our website
+        or use our services.
+      </p>
+
+      <p>
+        This policy applies to information collected through the Growvest
+        website, account registration features, communications, and
+        services that may become available in the future.
+      </p>
+
+      <p>
+        By using the website, you acknowledge this policy. Where applicable
+        law requires consent for a particular activity, we will request
+        that consent separately.
+      </p>
+
+      <h2 id="information">2. Information We Collect</h2>
+
+      <p>
+        Depending on which services are launched and used, Growvest may
+        collect the following categories of information:
+      </p>
+
+      <h3>A. Account information</h3>
+
+      <ul>
+        <li>First and last name.</li>
+        <li>Email address.</li>
+        <li>Account username or account identifier.</li>
+        <li>Authentication and account security information.</li>
+        <li>Communication preferences.</li>
+      </ul>
+
+      <h3>B. Identity and verification information</h3>
+
+      <p>
+        If legally required for a future investment service, identity
+        verification may be performed through a qualified third-party
+        provider. Depending on applicable requirements, that provider
+        may collect information such as:
+      </p>
+
+      <ul>
+        <li>Legal name and date of birth.</li>
+        <li>Residential address.</li>
+        <li>Government-issued identification information.</li>
+        <li>Verification results and related compliance records.</li>
+        <li>Information needed for applicable anti-money laundering checks.</li>
+      </ul>
+
+      <p>
+        We will describe the actual verification process and relevant
+        providers before collecting this information.
+      </p>
+
+      <h3>C. Financial and investment information</h3>
+
+      <p>
+        If investment services become available, we may need to process
+        information such as subscription records, transaction history,
+        payment status, investment interests, distributions, and
+        legally required investor records.
+      </p>
+
+      <h3>D. Technical information</h3>
+
+      <p>
+        When you visit the website, certain technical information may
+        be collected by our hosting provider or other services, including:
+      </p>
+
+      <ul>
+        <li>IP address and approximate location derived from it.</li>
+        <li>Browser type and operating system.</li>
+        <li>Device and connection information.</li>
+        <li>Pages visited and referring website.</li>
+        <li>Website usage, error, and diagnostic information.</li>
+      </ul>
+
+      <h3>E. Communications</h3>
+
+      <p>
+        If you contact us, we may process your name, email address,
+        message, and any other information you voluntarily include.
+        Please do not send passwords, private keys, seed phrases,
+        payment card details, or identity documents through ordinary
+        contact forms or email.
+      </p>
+
+      <h2 id="collection">3. How We Collect Information</h2>
+
+      <p>Information may be collected through:</p>
+
+      <ul>
+        <li>Information you enter into registration or contact forms.</li>
+        <li>Communications you send to Growvest.</li>
+        <li>Website hosting, security, and diagnostic services.</li>
+        <li>Identity verification providers, if implemented.</li>
+        <li>Payment or financial service providers, if implemented.</li>
+        <li>Wallet connection services, if introduced in the future.</li>
+      </ul>
+
+      <p>
+        We aim to collect only information reasonably necessary for
+        the relevant purpose.
+      </p>
+
+      <h2 id="use">4. How We Use Information</h2>
+
+      <p>Information may be used for purposes including:</p>
+
+      <ul>
+        <li>Operating and maintaining the website.</li>
+        <li>Creating and managing user accounts.</li>
+        <li>Responding to questions and support requests.</li>
+        <li>Protecting accounts and preventing unauthorized access.</li>
+        <li>Verifying identity and eligibility where legally required.</li>
+        <li>Processing and recording transactions if services launch.</li>
+        <li>Meeting applicable legal and regulatory obligations.</li>
+        <li>Improving website functionality and reliability.</li>
+        <li>Communicating important service or policy updates.</li>
+        <li>Detecting fraud, abuse, and security incidents.</li>
+      </ul>
+
+      <p>
+        We will not use personal information for purposes materially
+        different from those described here without providing any
+        notice or obtaining consent required by applicable law.
+      </p>
+
+      <h2 id="sharing">5. How We Share Information</h2>
+
+      <p>
+        Growvest does not sell personal information for money. Depending
+        on the services implemented, information may be shared in limited
+        circumstances with:
+      </p>
+
+      <h3>A. Service providers</h3>
+
+      <p>
+        Vendors that help operate the platform, such as hosting,
+        security, customer support, identity verification, payment
+        processing, analytics, and authentication providers.
+      </p>
+
+      <h3>B. Legal and regulatory authorities</h3>
+
+      <p>
+        Information may be disclosed when required by law, regulation,
+        legal process, court order, or a valid governmental request,
+        or when necessary to protect rights and safety.
+      </p>
+
+      <h3>C. Professional advisers</h3>
+
+      <p>
+        Information may be shared with attorneys, accountants,
+        auditors, and other professional advisers where reasonably
+        necessary for legitimate business or compliance purposes.
+      </p>
+
+      <h3>D. Business transfers</h3>
+
+      <p>
+        Information may be transferred as part of a merger, acquisition,
+        restructuring, financing, or sale of business assets, subject
+        to applicable privacy requirements.
+      </p>
+
+      <p>
+        Service providers are expected to handle information in
+        accordance with their contractual obligations and applicable law.
+      </p>
+
+      <h2 id="cookies">6. Cookies and Analytics</h2>
+
+      <p>
+        The Growvest website may use cookies, local storage, or similar
+        technologies if these features are implemented.
+      </p>
+
+      <p>These technologies may be used to:</p>
+
+      <ul>
+        <li>Remember website preferences.</li>
+        <li>Support essential website functionality.</li>
+        <li>Understand website traffic and performance.</li>
+        <li>Improve usability and security.</li>
+      </ul>
+
+      <p>
+        You can manage cookies through your browser settings. Blocking
+        certain cookies may affect website functionality.
+      </p>
+
+      <p>
+        If analytics or advertising technologies are introduced,
+        this policy and any required consent notices will be updated
+        to describe them.
+      </p>
+
+      <h2 id="security">7. Data Security</h2>
+
+      <p>
+        We intend to use appropriate administrative, technical, and
+        organizational safeguards to protect information against
+        unauthorized access, disclosure, alteration, and destruction.
+      </p>
+
+      <p>
+        Depending on the services launched, safeguards may include:
+      </p>
+
+      <ul>
+        <li>Encrypted connections using HTTPS.</li>
+        <li>Access controls and authentication protections.</li>
+        <li>Secure password handling by authentication providers.</li>
+        <li>Monitoring and security incident procedures.</li>
+        <li>Restricted access to sensitive information.</li>
+        <li>Appropriate vendor security requirements.</li>
+      </ul>
+
+      <p>
+        No website, transmission method, or storage system can be
+        guaranteed to be completely secure. We cannot promise absolute
+        security.
+      </p>
+
+      <h2 id="retention">8. Data Retention</h2>
+
+      <p>
+        We intend to retain personal information only for as long as
+        reasonably necessary for the purposes described in this policy,
+        including legal, regulatory, accounting, security, and dispute
+        resolution requirements.
+      </p>
+
+      <p>
+        Retention periods may vary depending on the type of information,
+        the reason it was collected, and applicable legal obligations.
+        Information may be securely deleted, anonymized, or otherwise
+        disposed of when no longer required, subject to applicable law.
+      </p>
+
+      <h2 id="rights">9. Your Privacy Rights</h2>
+
+      <p>
+        Depending on where you live and applicable law, you may have
+        rights concerning your personal information. These may include:
+      </p>
+
+      <ul>
+        <li>Requesting access to personal information we hold about you.</li>
+        <li>Requesting correction of inaccurate information.</li>
+        <li>Requesting deletion of certain personal information.</li>
+        <li>Requesting a copy of certain information in a portable format.</li>
+        <li>Withdrawing consent where processing relies on consent.</li>
+        <li>Objecting to or restricting certain processing activities.</li>
+        <li>Appealing certain privacy decisions where required by law.</li>
+        <li>Opting out of certain targeted advertising or data-sharing activities, if applicable.</li>
+      </ul>
+
+      <p>
+        These rights are not absolute and may be subject to legal
+        exceptions. For example, certain financial or compliance records
+        may need to be retained when required by law.
+      </p>
+
+      <p>
+        To make a privacy request, use the contact page on our website.
+        We may need to verify your identity before responding. We will
+        handle eligible requests within the time required by applicable law.
+      </p>
+
+      <p>
+        We will not unlawfully discriminate against you for exercising
+        privacy rights available under applicable law.
+      </p>
+
+      <h2 id="children">10. Children's Privacy</h2>
+
+      <p>
+        Growvest is not designed for children under the age of 13,
+        and we do not knowingly collect personal information directly
+        from children under 13.
+      </p>
+
+      <p>
+        Investment services, if introduced, may have additional age
+        and eligibility requirements. We will describe those requirements
+        before making any offering available.
+      </p>
+
+      <p>
+        If you believe a child has provided personal information to us,
+        please contact us so that the matter can be reviewed.
+      </p>
+
+      <h2 id="crypto">11. Digital Assets and Wallet Information</h2>
+
+      <p>
+        Growvest is not currently accepting Bitcoin, Ethereum,
+        cryptocurrency, or other digital asset deposits.
+      </p>
+
+      <p>
+        If wallet connection functionality is introduced in the future,
+        it may process a public wallet address, wallet connection status,
+        supported network information, and related technical data.
+      </p>
+
+      <p>
+        A public wallet address may be visible on a public blockchain
+        and may be associated with transaction information. Blockchain
+        transactions may be difficult or impossible to reverse or delete.
+      </p>
+
+      <p>
+        Growvest will not ask users to provide wallet seed phrases
+        or private keys. Never disclose these credentials to anyone.
+      </p>
+
+      <p>
+        Wallet connection alone does not establish identity, investor
+        eligibility, ownership of an investment, or completion of
+        an investment transaction.
+      </p>
+
+      <h2 id="third-party">12. Third-Party Websites and Services</h2>
+
+      <p>
+        Our website may contain links to external websites or services.
+        These services may have their own privacy policies and practices.
+      </p>
+
+      <p>
+        Growvest does not control the privacy practices of independent
+        third parties. We encourage you to review their policies before
+        submitting personal information.
+      </p>
+
+      <h2>13. International Visitors and Data Transfers</h2>
+
+      <p>
+        If you access Growvest from outside the United States, your
+        information may be processed in the United States or other
+        locations where our service providers operate.
+      </p>
+
+      <p>
+        Where applicable law requires specific safeguards for
+        international data transfers, those safeguards will be
+        implemented as required.
+      </p>
+
+      <h2>14. Policy Changes</h2>
+
+      <p>
+        We may update this Privacy Policy as the website, services,
+        legal requirements, or data practices change.
+      </p>
+
+      <p>
+        When changes are made, we will update the "Last updated"
+        date at the top of this page. Where legally required, we will
+        provide additional notice or obtain consent.
+      </p>
+
+      <h2 id="contact">15. Contact Information</h2>
+
+      <p>
+        If you have questions about this Privacy Policy or wish to
+        submit a privacy request, please contact Growvest through
+        our contact page.
+      </p>
+
+      <p>
+        <strong>Website:</strong>
+        <a href="index.html">Growvest</a>
+      </p>
+
+      <p>
+        <strong>Contact page:</strong>
+        <a href="contact.html">Contact Growvest</a>
+      </p>
+
+      <p>
+        An official privacy contact email and legal business address
+        should be added here once confirmed.
+      </p>
+
+      <div class="notice">
+        <strong>Important investment notice</strong>
+        <p>
+          This Privacy Policy explains information-handling practices.
+          It is not an investment offer, subscription agreement,
+          guarantee of returns, or promise that investment services
+          will become available.
+        </p>
+      </div>
+
+      <a href="index.html" class="back-link">← Back to Growvest</a>
+
+    </article>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-content">
+
+      <div class="footer-brand">GROWVEST</div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="investment-plans.html">Our Approach</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms</a>
+        <a href="risk-disclosure.html">Risk Disclosure</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Growvest. All rights reserved.
+      <br><br>
+      Growvest is under development and is not currently accepting
+      investments or deposits. Investing involves risk, including
+      possible loss of principal.
+    </div>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+```
